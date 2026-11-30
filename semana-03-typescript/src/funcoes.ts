@@ -1,33 +1,33 @@
 import {Prioridade, Status, Tarefa, prioridadePeso, Filtro} from "./tarefa.js";
 
-type TarefaAux = {
+ export type TarefaAux = {
     nome: string,
     prioridade: Prioridade,
     prazo: string,
     status: Status
 }
 
-const FiltroMap: Record<Exclude<Filtro, "todos">, Status> = {
+export const FiltroMap: Record<Exclude<Filtro, "todos">, Status> = {
     "pendentes": Status.PENDENTE,
     "concluidas": Status.CONCLUIDA,
     "em andamento": Status.EM_ANDAMENTO
 }
 
-function tituloValido(titulo: string): boolean {
+export function tituloValido(titulo: string): boolean {
     return titulo.trim().length > 0;
 }
 
-function formataData(data: Date): string {
+export function formataData(data: Date): string {
     const dia = data.getDate().toString().padStart(2, "0");
     const mes = (data.getMonth() + 1).toString().padStart(2, "0");
     const ano = data.getFullYear();
     return `${dia}/${mes}/${ano}`;
 }
-function lerData (data: string): Date {
+export function lerData (data: string): Date {
     return new Date(`${data}T00:00:00`);
 }
 
-function ordenaTarefas(tarefas: Tarefa[]): Tarefa[] {
+export function ordenaTarefas(tarefas: Tarefa[]): Tarefa[] {
     return tarefas.sort((a, b) => {
         const prioridadeA = prioridadePeso[a.prioridade];
         const prioridadeB = prioridadePeso[b.prioridade]; 
@@ -35,18 +35,18 @@ function ordenaTarefas(tarefas: Tarefa[]): Tarefa[] {
     })
 }
 
-function filtraTarefas(tarefas: Tarefa[], filtro: Filtro): Tarefa[] {
+export function filtraTarefas(tarefas: Tarefa[], filtro: Filtro): Tarefa[] {
     if (filtro === "todos") {
         return tarefas;
     }
     return tarefas.filter(tarefa => tarefa.getStatus() === FiltroMap[filtro]);  
 }
 
- function salvaTarefa(aux: string, tarefas: Tarefa[]): void {
+ export function salvaTarefa(aux: string, tarefas: Tarefa[]): void {
     localStorage.setItem(aux, JSON.stringify(tarefas.map(tarefa => tarefa.converte())));
 }
 
-function carregaTarefas(aux: string): Tarefa[]{
+export function carregaTarefas(aux: string): Tarefa[]{
     const tarefasAux: TarefaAux[] = JSON.parse(localStorage.getItem(aux) ?? "[]");
 
     return tarefasAux.map(item =>
@@ -54,6 +54,6 @@ function carregaTarefas(aux: string): Tarefa[]{
     );
 }
 
-function removeTarefa<T>(aux: T[], tarefa: T): T[] {
+export function removeTarefa<T>(aux: T[], tarefa: T): T[] {
     return aux.filter(aux2 => aux2 !== tarefa)
 }

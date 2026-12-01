@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #0000003b;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 25px 35px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #000000;
+}
+
+main h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    align-items: end;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#app > label {
+    max-width: 200px;
+    margin-bottom: 16px;
+}
+
+input,
+select,
+button {
+    font: inherit;
+    font-size: 14px;
+    border: none;
+    background-color: #ffffff;
+}
+
+input,
+select,
+button,
+li {
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+input,
+select,
+form button {
+    height: 38px;
+    min-width: 0;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+#nome {
+    height: 30px;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+ul {
+    list-style: none;
+    margin: 24px 0;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    background-color: #ffffffef;
+}
+
+li button {
+    padding: 6px 10px;
+}
+
+li.atrasado {
+    background-color: #c62828;
+    color: #ffffff;
+}
+
+.texto {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.texto strong {
+    font-size: 18px;
+}
+
+.texto small {
+    font-size: 14px;
+}
+
+li.Concluido{
+    background-color: #00ff0d;
+    color:#ffffff
+}

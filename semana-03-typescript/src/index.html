@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang = "pt-BR">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <title>Minhas Tarefas </title>
+        <link rel = "stylesheet" href = "../css/styles.css">
+    </head>
+    <body>
+        <main>
+            <h1>Minhas Tarefas</h1>
+
+            <div id = "app">
+                <label>Filtrar por status: 
+                    <select id="filtro">
+                            <option value="todos">Todos</option>
+                            <option value="atrasada">Atrasadas</option>
+                            <option value="pendentes">Pendente</option>
+                            <option value="em andamento">Em andamento</option>
+                            <option value="concluidas">Concluída</option>
+                    </select>
+                </label>
+                <form>
+                    <label>Nome:
+                        <input type="text" id="nome" required />
+                    </label>
+                    <label >Prioridade: 
+                        <select id="prioridade" required>
+                            <option value="Baixa">Baixa</option>
+                            <option value="Média">Média</option>
+                            <option value="Alta">Alta</option>
+                        </select>
+                    </label>
+                    <label>Status: 
+                        <select id="status" required>
+                            <option value="Pendente">Pendente</option>
+                            <option value="Em andamento">Em andamento</option>
+                            <option value="Concluída">Concluída</option>
+                        </select>
+                        </label>
+                    <label>Prazo:
+                        <input type="date" id="prazo" required />
+                    </label>
+                    <button type="submit">Adicionar</button>
+                </form>
+                <ul></ul>
+            </div>
+            <script type="module" src = "../build/index.js"></script>
+        </main>
+        
+    </body>
+
+</html>

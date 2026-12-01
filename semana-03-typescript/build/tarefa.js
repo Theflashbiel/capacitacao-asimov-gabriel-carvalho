@@ -3,17 +3,20 @@ export var Prioridade;
     Prioridade["BAIXA"] = "Baixa";
     Prioridade["MEDIA"] = "M\u00E9dia";
     Prioridade["ALTA"] = "Alta";
+    Prioridade["ATRASADA"] = "Atrasada";
 })(Prioridade || (Prioridade = {}));
 export const prioridadePeso = {
     [Prioridade.BAIXA]: 1,
     [Prioridade.MEDIA]: 2,
-    [Prioridade.ALTA]: 3
+    [Prioridade.ALTA]: 3,
+    [Prioridade.ATRASADA]: 4
 };
 export var Status;
 (function (Status) {
     Status["PENDENTE"] = "Pendente";
     Status["EM_ANDAMENTO"] = "Em andamento";
     Status["CONCLUIDA"] = "Conclu\u00EDda";
+    Status["ATRASADA"] = "Atrasada";
 })(Status || (Status = {}));
 export class Tarefa {
     nome;

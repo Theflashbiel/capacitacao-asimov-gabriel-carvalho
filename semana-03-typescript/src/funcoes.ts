@@ -7,7 +7,7 @@ import {Prioridade, Status, Tarefa, prioridadePeso, Filtro} from "./tarefa.js";
     status: Status
 }
 
-export const FiltroMap: Record<Exclude<Filtro, "todos">, Status> = {
+export const FiltroMap: Record<Exclude<Filtro, "todos" | "atrasada">, Status> = {
     "pendentes": Status.PENDENTE,
     "concluidas": Status.CONCLUIDA,
     "em andamento": Status.EM_ANDAMENTO
@@ -38,6 +38,9 @@ export function ordenaTarefas(tarefas: Tarefa[]): Tarefa[] {
 export function filtraTarefas(tarefas: Tarefa[], filtro: Filtro): Tarefa[] {
     if (filtro === "todos") {
         return tarefas;
+    }
+      if (filtro === "atrasada") {
+        return tarefas.filter(tarefa => tarefa.atrasado());
     }
     return tarefas.filter(tarefa => tarefa.getStatus() === FiltroMap[filtro]);  
 }

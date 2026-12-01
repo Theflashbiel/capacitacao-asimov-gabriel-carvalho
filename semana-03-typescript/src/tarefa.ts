@@ -12,21 +12,24 @@ export interface TarefaStatus extends TarefaDados {
 export enum Prioridade {
     BAIXA = "Baixa",
     MEDIA = "Média",
-    ALTA = "Alta"
+    ALTA = "Alta",
+    ATRASADA = "Atrasada"
 }
 
 export const prioridadePeso: Record<Prioridade, number> = {
     [Prioridade.BAIXA]: 1,
     [Prioridade.MEDIA]: 2,
-    [Prioridade.ALTA]: 3
+    [Prioridade.ALTA]: 3,
+    [Prioridade.ATRASADA]: 4
 }
 
 export enum Status {
     PENDENTE = "Pendente",
     EM_ANDAMENTO = "Em andamento",
-    CONCLUIDA = "Concluída"
+    CONCLUIDA = "Concluída",
+    ATRASADA = "Atrasada"
 }
-export type Filtro = "todos" | "pendentes" | "concluidas" | "em andamento";
+export type Filtro = "todos" | "pendentes" | "concluidas" | "em andamento" | "atrasada";
 
 export class Tarefa implements TarefaDados {
     public readonly nome: string

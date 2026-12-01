@@ -27,6 +27,9 @@ export function filtraTarefas(tarefas, filtro) {
     if (filtro === "todos") {
         return tarefas;
     }
+    if (filtro === "atrasada") {
+        return tarefas.filter(tarefa => tarefa.atrasado());
+    }
     return tarefas.filter(tarefa => tarefa.getStatus() === FiltroMap[filtro]);
 }
 export function salvaTarefa(aux, tarefas) {

@@ -33,6 +33,10 @@ semana-03-typescript/
 └── tsconfig.json
 ```
 
+## Link do Site
+https://theflashbiel.github.io/capacitacao-asimov-gabriel-carvalho/semana-03-typescript/src/index.html
+
+
 ## Como rodar localmente 
 
 ### Pré-requisitos

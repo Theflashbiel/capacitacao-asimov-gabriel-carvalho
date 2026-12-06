@@ -3,6 +3,7 @@
 
 @theme {
     --color-marrom: #664600;
+    --background-color-azul: #00060f;
 
     --animate-direita: direita 2s ease-in-out infinite;
     --animate-fadeIn: fadeIn 2s ease-in-out infinite;

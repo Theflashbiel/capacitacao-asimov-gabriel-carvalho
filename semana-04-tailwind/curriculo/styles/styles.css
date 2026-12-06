@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+
+@theme {
+    --color-marrom: #664600;
+
+    --animate-direita: direita 2s ease-in-out infinite;
+    --animate-fadeIn: fadeIn 2s ease-in-out infinite;
+    --animate-fadeIn2: fadeIn2 1s ease-in-out forwards;
+    @keyframes direita {
+        0%   { transform: translateX(0px); }
+        50%  { transform: translateX(10px); }
+        100% { transform: translateX(0px); }
+    }
+
+    @keyframes fadeIn {
+        0%   { opacity: 0.2; }
+        50%   { opacity: 1; }
+        100% { opacity: 0.2; }
+    }
+    @keyframes fadeIn2 {
+        0%   { opacity: 0; }
+        100% { opacity: 1; }
+    }
+}

@@ -8,24 +8,45 @@
         <title>Currículo</title>
     </head>
     <body>
-        <header class="sm:hidden flex justify-center pt-5 bg-white">
+        
+         <header class="sm:hidden flex justify-center pt-5 bg-white">
             <button id="open" type="button" class="bg-white" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
-                <i class="fa fa-bars text-2xl"></i>
+                 <i class="fa fa-bars text-2xl"></i>
             </button>
         </header>
-         <div id="menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 invisible bg-white transition-all duration-500 ease-in-out">
-                    <div class="overflow-hidden min-h-0">
-                        <nav class="flex flex-col items-center gap-2 py-5">
-                            <a href="index.html" class="text-gray-500 font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Home</a>
-                            <a href="portifolio.html" class="text-gray-500 font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Portifolio</a>
-                            <a href="curriculo.html" class="text-gray-500 font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Curriculo</a>
-                            <a href="contato.html" class="text-gray-500 font-medium  hover:bg-gray-100 p-3 rounded-lg duration-300">Contatos</a>
-                        </nav>
-                    </div>
+
+        <nav class="hidden sm:flex justify-center gap-4 py-5 bg-white">
+            <a href="index.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Home</a>
+            <a href="portifolio.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Portifolio</a>
+            <a href="curriculo.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Curriculo</a>
+            <a href="contato.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Contatos</a>
+        </nav>
+        <div id="menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 invisible bg-white transition-all duration-500 ease-in-out">
+            <div class="overflow-hidden min-h-0">
+                <nav class="flex flex-col items-center gap-2 py-5">
+                    <a href="index.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Home</a>
+                    <a href="portifolio.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Portifolio</a>
+                    <a href="curriculo.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Curriculo</a>
+                    <a href="contato.html" class="text-black font-medium hover:bg-gray-100 p-3 rounded-lg duration-300">Contatos</a>
+                </nav>
             </div>
-        <main>
-            
+        </div>
+        <main class="max-w-5xl mx-auto px-4 py-2 md:py-50 animate-fadeIn2 duration-300">
+            <div class=" group w-full flex flex-col md:flex-row items-center justify-center mt-10 md:gap-12  ">
+                <div class="mb-6 px-4 shrink-0 ">
+                    <img
+                        src="./assets/foto_Asimov.jpg"
+                        alt = "Foto Asimov"
+                        class="rounded-full size-64   object-cover hover:scale-110 duration-300"
+                    >
+                </div>
+                <div class="text-center md:text-left">
+                    <h1 class="text-red-800 font-bold text-4xl md:text-7xl group-hover:animate-direita ">Gabriel</h1>
+                    <p class="text-marrom font-medium text-3xl md:text-5xl mb-4">Carvalho de Toledo e Silva</p>
+                    <h2 class="text-xl font-medium text-blue-400 group-hover:animate-fadeIn">Assessor de Recursos Humanos, Asimov Junior - Trainee Desktop</h2>
+                </div>
+            </div>
         </main>
-        <script defer src="../build/script.js"></script>
+        <script type = "module" src="../build/script.js"></script>
     </body>
 </html>

@@ -13,6 +13,7 @@
     --color-red-700: oklch(50.5% 0.213 27.518);
     --color-red-800: oklch(44.4% 0.177 26.899);
     --color-blue-400: oklch(70.7% 0.165 254.624);
+    --color-blue-600: oklch(54.6% 0.245 262.881);
     --color-gray-100: oklch(96.7% 0.003 264.542);
     --color-gray-200: oklch(92.8% 0.006 264.531);
     --color-gray-300: oklch(87.2% 0.01 258.338);
@@ -265,6 +266,10 @@
   .aspect-video {
     aspect-ratio: var(--aspect-video);
   }
+  .size-10 {
+    width: calc(var(--spacing) * 10);
+    height: calc(var(--spacing) * 10);
+  }
   .size-40 {
     width: calc(var(--spacing) * 40);
     height: calc(var(--spacing) * 40);
@@ -327,6 +332,9 @@
   }
   .animate-fadeIn2 {
     animation: var(--animate-fadeIn2);
+  }
+  .cursor-default {
+    cursor: default;
   }
   .resize {
     resize: both;
@@ -520,6 +528,9 @@
   .text-blue-400 {
     color: var(--color-blue-400);
   }
+  .text-blue-600 {
+    color: var(--color-blue-600);
+  }
   .text-marrom {
     color: var(--color-marrom);
   }
@@ -623,6 +634,9 @@
     .hover\:bg-gray-600:hover {
       background-color: var(--color-gray-600);
     }
+    .hover\:text-red-700:hover {
+      color: var(--color-red-700);
+    }
   }
   @media (width >= 40rem) {
     .sm\:flex {
@@ -655,6 +669,9 @@
     }
     .md\:justify-start {
       justify-content: flex-start;
+    }
+    .md\:gap-4 {
+      gap: calc(var(--spacing) * 4);
     }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);

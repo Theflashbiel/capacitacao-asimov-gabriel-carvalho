@@ -9,7 +9,7 @@
   "main": "index.js",
   "devDependencies": {},
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./styles/styles.css -o ./styles/output.css --watch"
+    "dev": "npx @tailwindcss/cli -i ./src/styles/styles.css -o ./src/styles/output.css --watch"
   },
   "keywords": [],
   "author": "",

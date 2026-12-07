@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="../styles/output.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Design System</title>
+    </head>
+    <body class="bg-gray-200 dark:bg-azul">
+        <header class="sm:hidden flex justify-center pt-5 bg-gray-200 dark:bg-azul">
+            <button id="open" type="button" class="bg-gray-200 dark:bg-azul" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+                 <i class="fa fa-bars text-2xl dark:text-white"></i>
+            </button>
+        </header>
+
+        <nav class="hidden sm:flex justify-center gap-4 py-5 bg-gray-200 dark:bg-azul">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="portifolio.html" class="nav-link">Portifolio</a>
+            <a href="curriculo.html" class="nav-link">Curriculo</a>
+            <a href="contato.html" class="nav-link">Contatos</a>
+             <a href="design_System.html" class="nav-link">Design System</a>
+        </nav>
+        <div id="menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 invisible bg-gray-200 dark:bg-azul transition-all duration-500 ease-in-out">
+            <div class="overflow-hidden min-h-0">
+                <nav class="flex flex-col items-center gap-2 py-5">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="portifolio.html" class="nav-link">Portifolio</a>
+                    <a href="curriculo.html" class="nav-link">Curriculo</a>
+                    <a href="contato.html" class="nav-link">Contatos</a>
+                    <a href="design_System.html" class="nav-link">Design System</a>
+                </nav>
+            </div>
+        </div>
+
+        <main class="w-full max-w-350 mx-auto p-4 md:p-8 animate-fadeIn2">
+            <section class="card">
+                <h1 class="text-4xl md:text-5xl font-bold text-red-700 text-center mb-4 font-serif dark:text-red-500">Design System</h1>
+                <p class="text-center text-stone-500 dark:text-slate-400 mb-8">As cores, textos e componentes usados para montar este site.</p>
+
+                
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Cores</h2>
+
+                <h3 class="text-xl font-semibold">Cores do tema (@theme)</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                    <div>
+                        <div class="h-20 rounded-lg bg-marrom"></div>
+                        <p class="font-semibold mt-2">marrom</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">#664600 · sobrenome</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-azul border border-stone-300 dark:border-slate-600"></div>
+                        <p class="font-semibold mt-2">azul</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">#00060f · fundo escuro</p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-6">Cores do Tailwind usadas</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                    <div>
+                        <div class="h-20 rounded-lg bg-red-700"></div>
+                        <p class="font-semibold mt-2">red-700</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">títulos e destaques</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-red-500"></div>
+                        <p class="font-semibold mt-2">red-500</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">títulos no modo escuro</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-blue-600"></div>
+                        <p class="font-semibold mt-2">blue-600</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">contatos</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-blue-400"></div>
+                        <p class="font-semibold mt-2">blue-400</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">cargo e contatos no escuro</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-gray-200 border border-stone-300 dark:border-slate-600"></div>
+                        <p class="font-semibold mt-2">gray-200</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">fundo claro</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-stone-50 border border-stone-300 dark:border-slate-600"></div>
+                        <p class="font-semibold mt-2">stone-50</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">card claro</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-slate-900 border border-stone-300 dark:border-slate-600"></div>
+                        <p class="font-semibold mt-2">slate-900</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">card escuro</p>
+                    </div>
+                    <div>
+                        <div class="h-20 rounded-lg bg-stone-500"></div>
+                        <p class="font-semibold mt-2">stone-500</p>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">texto secundário</p>
+                    </div>
+                </div>
+
+                
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Tipografia</h2>
+                <div class="flex flex-col gap-5">
+                    <div>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">Título da página · text-5xl font-bold font-serif</p>
+                        <p class="text-4xl md:text-5xl font-bold font-serif text-red-700 dark:text-red-500">Currículo</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">Título de seção · text-2xl font-bold</p>
+                        <p class="text-2xl font-bold border-b-2">Formação Acadêmica</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">Subtítulo · text-xl font-semibold</p>
+                        <p class="text-xl font-semibold">Engenharia de Computação</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">Parágrafo · text-lg leading-relaxed</p>
+                        <p class="text-lg leading-relaxed">Gosto de aprender coisas novas e resolver problemas.</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-stone-500 dark:text-slate-400">Texto secundário · text-stone-500 / dark:text-slate-400</p>
+                        <p class="text-stone-500 dark:text-slate-400">Em andamento — 5º período</p>
+                    </div>
+                </div>
+
+                
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Componentes</h2>
+
+                <h3 class="text-xl font-semibold">nav-link</h3>
+                <p class="text-stone-500 dark:text-slate-400 mb-2">Links do menu, com fundo no hover.</p>
+                <div class="flex flex-wrap gap-2">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="portifolio.html" class="nav-link">Portifolio</a>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-8">badge</h3>
+                <p class="text-stone-500 dark:text-slate-400 mb-2">Etiquetas das habilidades.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="badge">TypeScript</span>
+                    <span class="badge">Tailwind</span>
+                    <span class="badge">Git e GitHub</span>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-8">card</h3>
+                <p class="text-stone-500 dark:text-slate-400 mb-2">A caixa que envolve o conteúdo de cada página (esta página está dentro de um).</p>
+                <div class="card min-h-auto! border border-stone-200 dark:border-slate-700">
+                    <h4 class="text-xl font-semibold">Título do card</h4>
+                    <p>Conteúdo do card.</p>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-8">Destaque com borda</h3>
+                <p class="text-stone-500 dark:text-slate-400 mb-2">Usado na formação acadêmica e nos contatos.</p>
+                <div class="border-l-4 border-red-700 dark:border-red-500 pl-4">
+                    <p class="text-xl font-semibold">Ensino Médio</p>
+                    <p class="text-stone-500 dark:text-slate-400">2019 — 2021</p>
+                </div>
+
+            
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Animações</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <p class="font-semibold">animate-direita</p>
+                        <p class="text-red-700 dark:text-red-500 font-bold text-2xl animate-direita">Gabriel</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold">animate-fadeIn</p>
+                        <p class="text-blue-400 font-medium text-xl animate-fadeIn">Pisca devagar</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold">animate-fadeIn2</p>
+                        <p class="text-stone-500 dark:text-slate-400">Aparece ao abrir a página (usado no main)</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script type="module" src="../../build/scripts/menu.js"></script>
+    </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="../styles/output.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Contato</title>
+    </head>
+    <body class="bg-gray-200 dark:bg-azul">
+        <header class="sm:hidden flex justify-center pt-5 bg-gray-200 dark:bg-azul">
+            <button id="open" type="button" class="bg-gray-200 dark:bg-azul" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+                 <i class="fa fa-bars text-2xl dark:text-white"></i>
+            </button>
+        </header>
+
+        <nav class="hidden sm:flex justify-center gap-4 py-5 bg-gray-200 dark:bg-azul">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="portifolio.html" class="nav-link">Portifolio</a>
+            <a href="curriculo.html" class="nav-link">Curriculo</a>
+            <a href="contato.html" class="nav-link">Contatos</a>
+            <a href="design_System.html" class="nav-link">Design System</a>
+        </nav>
+        <div id="menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 invisible bg-gray-200 dark:bg-azul transition-all duration-500 ease-in-out">
+            <div class="overflow-hidden min-h-0">
+                <nav class="flex flex-col items-center gap-2 py-5">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="portifolio.html" class="nav-link">Portifolio</a>
+                    <a href="curriculo.html" class="nav-link">Curriculo</a>
+                    <a href="contato.html" class="nav-link">Contatos</a>
+                    <a href="design_System.html" class="nav-link">Design System</a>
+                </nav>
+            </div>
+        </div>
+        <main class="w-full max-w-350 mx-auto p-4 md:p-8 animate-fadeIn2">
+            <section class="card items-center justify-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-red-700 text-center mb-8 font-serif dark:text-red-500">Contato</h1>
+                <h3 class="text-xl font-semibold">E-mail:</h3>
+                <div class="flex flex-col md:flex-row md:gap-4 ">
+                    <span class="border-l-4 border-red-700 dark:border-red-500 pl-4 text-blue-600 dark:text-blue-400 hover:text-red-700 dark:hover:text-red-400 cursor-default duration-300">gabrielcts10@gmail.com</span>
+                    <span class="border-l-4 border-red-700 dark:border-red-500 pl-4 text-blue-600 dark:text-blue-400 hover:text-red-700 dark:hover:text-red-400 cursor-default duration-300">gabrieltoledo@asimovjr.com.br</span>
+                </div>
+                <h3 class="text-xl font-semibold mt-6">Telefone:</h3>
+                <span class="text-blue-600 dark:text-blue-400 hover:text-red-700 dark:hover:text-red-400 cursor-default duration-300">(12) 98868-6711</span>
+                <div class="flex gap-4 mt-6">
+                    <a href="https://github.com/Theflashbiel">
+                        <img src="../assets/github-logo.png" alt="Ícone do GitHub" class="size-10 hover:scale-110 duration-300">
+                    </a>
+                    <a href="https://www.linkedin.com/in/gabriel-carvalho-de-toledo-e-silva-6452b1426/">
+                        <img src="../assets/linkedin.png" alt="Ícone do LinkedIn" class="size-10 hover:scale-110 duration-300">
+                    </a>
+                    <a href="https://www.instagram.com/gabrie_carvalho10/">
+                        <img src="../assets/instagram_icon.png" alt="Ícone do Instagram" class="size-10 hover:scale-110 duration-300">
+                    </a>
+                </div>
+            </section>
+        </main>
+        <script type = "module" src="../../build/scripts/menu.js"></script>
+    </body>
+</html>

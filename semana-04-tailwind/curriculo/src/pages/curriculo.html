@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="../styles/output.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Currículo</title>
+    </head>
+    <body class="bg-gray-200 dark:bg-azul">
+        <header class="sm:hidden flex justify-center pt-5 bg-gray-200 dark:bg-azul">
+            <button id="open" type="button" class="bg-gray-200 dark:bg-azul" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+                 <i class="fa fa-bars text-2xl dark:text-white"></i>
+            </button>
+        </header>
+
+        <nav class="hidden sm:flex justify-center gap-4 py-5 bg-gray-200 dark:bg-azul">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="portifolio.html" class="nav-link">Portifolio</a>
+            <a href="curriculo.html" class="nav-link">Curriculo</a>
+            <a href="contato.html" class="nav-link">Contatos</a>
+            <a href="design_System.html" class="nav-link">Design System</a>
+        </nav>
+        <div id="menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 invisible bg-gray-200 dark:bg-azul transition-all duration-500 ease-in-out">
+            <div class="overflow-hidden min-h-0">
+                <nav class="flex flex-col items-center gap-2 py-5">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="portifolio.html" class="nav-link">Portifolio</a>
+                    <a href="curriculo.html" class="nav-link">Curriculo</a>
+                    <a href="contato.html" class="nav-link">Contatos</a>
+                    <a href="design_System.html" class="nav-link">Design System</a>
+                </nav>
+            </div>
+        </div>
+        <main class="w-full max-w-350 mx-auto p-4 md:p-8 animate-fadeIn2">
+            <section class="card">
+                <h1 class="text-4xl md:text-5xl font-bold text-red-700 text-center mb-8 font-serif dark:text-red-500">Currículo</h1>
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Dados Pessoais</h2>
+                    <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 ">
+                        <img
+                            src="../assets/foto_Asimov.jpg"
+                            alt="Foto Gabriel Carvalho"
+                            class="size-48 md:size-60 rounded-full object-cover shrink-0"
+                        >
+                         <div class="text-center md:text-left">
+                            <h3 class="text-xl font-semibold">Nome:</h3>
+                            <p>Gabriel Carvalho de Toledo e Silva</p>
+
+                            <h3 class="text-xl font-semibold mt-4">Data de Nascimento:</h3>
+                            <p>18/05/2004</p>
+
+                            <h3 class="text-xl font-semibold mt-4">Residência:</h3>
+                            <p>Taubaté, São Paulo</p>
+                        </div>
+                    </div>
+                <h2 class = "text-2xl font-bold mt-10 border-b-2 mb-4">Sobre Mim</h2>
+                <p class="text-lg text-left md:text-justify leading-relaxed mb-3">
+                    Olá! Sou Gabriel Carvalho, estudante de Engenharia de Computação na Universidade Federal de Itajubá (UNIFEI).
+                </p>
+                <p class="text-lg text-left md:text-justify leading-relaxed">
+                    Tenho interesse em desenvolvimento de software e tecnologia. Gosto de aprender coisas novas, resolver problemas e desenvolver projetos que me permitam colocar meus conhecimentos em prática.
+                </p>
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Formação Acadêmica</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="border-l-4 border-red-700 dark:border-red-500 pl-4">
+                        <h3 class="text-xl font-semibold">Engenharia de Computação</h3>
+                        <p>Universidade Federal de Itajubá (UNIFEI)</p>
+                        <p>Itajubá, MG, Brasil</p>
+                        <p class="text-stone-500 dark:text-slate-400">Em andamento — 5º período</p>
+                    </div>
+
+                    <div class="border-l-4 border-red-700 dark:border-red-500 pl-4">
+                        <h3 class="text-xl font-semibold">Ensino Médio</h3>
+                        <p>Colégio Jardim das Nações (CJN)</p>
+                        <p>Taubaté, SP, Brasil</p>
+                        <p class="text-stone-500 dark:text-slate-400">2019 — 2021</p>
+                    </div>
+                </div>
+                <h2 class="text-2xl font-bold mt-10 border-b-2 mb-4">Habilidades</h2>
+                <h3 class="text-xl font-semibold">Linguagens de Programação</h3>
+                <div class="flex flex-wrap gap-2 mt-2">
+                    <span class="badge">C</span>
+                    <span class="badge">C++</span>
+                    <span class="badge">Java</span>
+                    <span class="badge">Typesript</span>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-6">Ferramentas</h3>
+                <div class="flex flex-wrap gap-2 mt-2">
+                    <span class="badge">Git e GitHub</span>
+                    <span class="badge">VS Code</span>
+                </div>
+
+                <h3 class="text-xl font-semibold mt-6">Soft Skills</h3>
+                <div class="flex flex-wrap gap-2 mt-2">
+                    <span class="badge">Comunicação</span>
+                    <span class="badge">Trabalho em equipe</span>
+                    <span class="badge">Adaptabilidade</span>
+                    <span class="badge">Aprendizado rápido</span>
+                </div>
+            </section>
+        </main>
+
+
+        <script type = "module" src="../../build/scripts/menu.js"></script>
+    </body>
+</html>

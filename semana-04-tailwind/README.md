@@ -16,7 +16,7 @@
 - Algumas vezes o compilador do tailwind bugava e eu tinha que  reiniciar o vscode
 
 ## Estruturas das Pastas
-
+```
 semana-04-tailwind/
 ├── README.md
 └── curriculo/
@@ -49,7 +49,7 @@ semana-04-tailwind/
     ├── package-lock.json
     ├── package.json
     └── tsconfig.json
-
+```
 ## Link do Site
 [Portifólio](https://theflashbiel.github.io/capacitacao-asimov-gabriel-carvalho/semana-04-tailwind/curriculo/src/pages/index.html)
 

@@ -1,7 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
 
 @theme {
+
+    --font-sans: "Poppins", sans-serif;
+
+    --leading-padrao: 1.75;
+    --leading-relaxed: 1.75;
+    --text-xs--line-height: 1.75;
+    --text-sm--line-height: 1.75;
+    --text-base--line-height: 1.75;
+    --text-lg--line-height: 1.75;
+    --text-xl--line-height: 1.75;
+    --text-2xl--line-height: 1.75;
+    --text-3xl--line-height: 1.75;
+    --text-4xl--line-height: 1.75;
+    --text-5xl--line-height: 1.75;
+    --text-6xl--line-height: 1.75;
+    --text-7xl--line-height: 1.75;
+
+
     --color-marrom: #664600;
     --background-color-azul: #00060f;
 
@@ -22,6 +41,13 @@
     @keyframes fadeIn2 {
         0%   { opacity: 0; }
         100% { opacity: 1; }
+    }
+}
+
+/* Texto sem classe de tamanho também usa 1.75 */
+@layer base {
+    html {
+        line-height: 1.75;
     }
 }
 

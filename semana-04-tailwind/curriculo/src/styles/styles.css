@@ -44,7 +44,6 @@
     }
 }
 
-/* Texto sem classe de tamanho também usa 1.75 */
 @layer base {
     html {
         line-height: 1.75;

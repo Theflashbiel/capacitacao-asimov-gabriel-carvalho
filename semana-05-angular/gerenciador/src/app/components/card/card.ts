@@ -13,7 +13,8 @@ import { DataBrPipe } from '../../pipes/data_pipe';
 export class Card {
 
    @Input({ required: true }) tarefa!: Tarefa;      
-  @Output() alternar = new EventEmitter<number>();
+   @Output() mudarStatus = new EventEmitter<Status>();   
+    protected readonly listaStatus = Object.values(Status); 
   @Output() remover = new EventEmitter<number>();  
 
   protected readonly Prioridade = Prioridade;      

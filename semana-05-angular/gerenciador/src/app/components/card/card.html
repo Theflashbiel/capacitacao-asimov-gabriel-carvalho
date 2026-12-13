@@ -23,9 +23,15 @@
   </div>
 
     <div class="flex flex-wrap gap-2">
-    <button type="button" class="btn bg-red-700 text-white hover:bg-red-800" (click)="alternar.emit(tarefa.id)">
-      {{ concluida ? 'Reabrir' : 'Concluir' }}
-    </button>
+        <select
+      #seletor
+      class="input w-auto! cursor-pointer"
+      (change)="mudarStatus.emit($any(seletor.value))"
+    >
+      @for (s of listaStatus; track s) {
+        <option [value]="s" [selected]="s === tarefa.status">{{ s }}</option>
+      }
+    </select>
     <a [routerLink]="['/editar', tarefa.id]" class="btn bg-slate-300 text-black dark:bg-slate-700 dark:text-white">Editar</a>
     <button type="button" class="btn bg-slate-300 text-black dark:bg-slate-700 dark:text-white hover:text-red-700" (click)="remover.emit(tarefa.id)">
       Remover

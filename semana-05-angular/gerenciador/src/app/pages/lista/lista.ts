@@ -1,7 +1,7 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TarefaService } from '../../services/tarefa_services';
-import { Filtro as TipoFiltro, estaAtrasada } from '../../models/tarefa_modelo';
+import { Filtro as TipoFiltro, Status, estaAtrasada } from '../../models/tarefa_modelo';
 import { Card } from '../../components/card/card';
 import { Filtro } from '../../components/filtro/filtro';
 
@@ -14,8 +14,10 @@ import { Filtro } from '../../components/filtro/filtro';
 export class Lista {
   protected readonly tarefaService = inject(TarefaService);
 
+ 
   protected readonly filtro = signal<TipoFiltro>('todas');
 
+ 
   protected readonly tarefasFiltradas = computed(() => {
     const tarefas = this.tarefaService.tarefas();
     const filtro = this.filtro();
@@ -25,8 +27,9 @@ export class Lista {
     return tarefas.filter(t => t.status === filtro);
   });
 
-  protected alternar(id: number): void {
-    this.tarefaService.alternarConclusao(id);
+
+  protected mudarStatus(id: number, status: Status): void {
+    this.tarefaService.mudarStatus(id, status);
   }
 
   protected remover(id: number): void {

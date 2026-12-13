@@ -43,7 +43,10 @@ export class TarefaService {
     );
   }
 
-
+  public mudarStatus(id: number, status: Status): void {
+    this.lista.update(tarefas => tarefas.map(t => (t.id === id ? { ...t, status } : t)));
+  }
+  
   public remover(id: number): void {
     this.lista.update(tarefas => tarefas.filter(t => t.id !== id));
   }

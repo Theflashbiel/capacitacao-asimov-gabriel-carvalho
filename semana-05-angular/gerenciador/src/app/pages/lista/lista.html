@@ -3,10 +3,16 @@
     <h1 class="text-3xl font-bold">Minhas tarefas</h1>
     <a routerLink="/nova" class="btn bg-red-700 text-white hover:bg-red-800 text-center">+ Nova tarefa</a>
   </div>
+
   <app-filtro [filtroAtual]="filtro()" (filtroMudou)="filtro.set($event)" />
+
   <div class="grid gap-4 md:grid-cols-2">
-        @for (tarefa of tarefasFiltradas(); track tarefa.id) {
-      <app-card [tarefa]="tarefa" (alternar)="alternar($event)" (remover)="remover($event)" />
+    @for (tarefa of tarefasFiltradas(); track tarefa.id) {
+      <app-card
+        [tarefa]="tarefa"
+        (mudarStatus)="mudarStatus(tarefa.id, $event)"
+        (remover)="remover($event)"
+      />
     } @empty {
       <p class="md:col-span-2 text-center text-slate-500 py-10">Nenhuma tarefa encontrada.</p>
     }

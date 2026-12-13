@@ -53,7 +53,7 @@
 
 @utility nav-link {
     @apply text-black dark:text-white font-medium p-3 rounded-lg duration-300
-           hover:bg-gray-100 dark:hover:bg-gray-800;
+          ;
 }
 
 @utility card {

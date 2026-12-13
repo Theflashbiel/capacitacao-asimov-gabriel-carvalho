@@ -1,9 +1,37 @@
-import { Component } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { TarefaService } from '../../services/tarefa_services';
+import { Filtro as TipoFiltro, estaAtrasada } from '../../models/tarefa_modelo';
+import { Card } from '../../components/card/card';
+import { Filtro } from '../../components/filtro/filtro';
 
 @Component({
-  imports: [],
+  imports: [RouterLink, Card, Filtro],
   selector: 'app-lista',
   styleUrl: './lista.css',
   templateUrl: './lista.html',
 })
-export class Lista {}
+export class Lista {
+  protected readonly tarefaService = inject(TarefaService);
+
+  protected readonly filtro = signal<TipoFiltro>('todas');
+
+  protected readonly tarefasFiltradas = computed(() => {
+    const tarefas = this.tarefaService.tarefas();
+    const filtro = this.filtro();
+
+    if (filtro === 'todas') return tarefas;
+    if (filtro === 'atrasadas') return tarefas.filter(t => estaAtrasada(t));
+    return tarefas.filter(t => t.status === filtro);
+  });
+
+  protected alternar(id: number): void {
+    this.tarefaService.alternarConclusao(id);
+  }
+
+  protected remover(id: number): void {
+    if (confirm('Tem certeza que deseja remover esta tarefa?')) {
+      this.tarefaService.remover(id);
+    }
+  }
+}

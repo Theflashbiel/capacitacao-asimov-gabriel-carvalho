@@ -3,7 +3,7 @@ import { NovaTarefa, Prioridade, Status, Tarefa } from '../models/tarefa_modelo'
 
 @Injectable({ providedIn: 'root' })
 export class TarefaService {
-  private proximoId = 4;
+  private proximoId = 1;
 
   private readonly lista = signal<Tarefa[]>([]);
 

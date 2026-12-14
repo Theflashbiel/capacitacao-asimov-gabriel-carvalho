@@ -1,5 +1,5 @@
 <section class="card p-6! min-h-0! max-w-xl mx-auto">
-  <h1 class="text-3xl font-bold mb-6">Nova tarefa</h1>
+   <h1 class="text-3xl font-bold mb-6">{{ idEdicao !== null ? 'Editar tarefa' : 'Nova tarefa' }}</h1>
 
   <form class="flex flex-col gap-4" (ngSubmit)="salvar()">
     <label class="flex flex-col gap-1">
@@ -48,8 +48,8 @@
 
     <div class="flex gap-2 justify-end mt-2">
       <a routerLink="/" class="btn bg-slate-300 text-black dark:bg-slate-700 dark:text-white">Cancelar</a>
-      <button type="submit" class="btn bg-red-700 text-white hover:bg-red-800" [disabled]="!tituloValido">
-        Salvar
+     <button type="submit" class="btn bg-red-700 text-white hover:bg-red-800" [disabled]="!tituloValido">
+        {{ idEdicao !== null ? 'Salvar alterações' : 'Criar tarefa' }}
       </button>
     </div>
   </form>

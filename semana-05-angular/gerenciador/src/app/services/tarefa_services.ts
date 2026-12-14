@@ -5,8 +5,8 @@ import { NovaTarefa, Prioridade, Status, Tarefa } from '../models/tarefa_modelo'
 export class TarefaService {
   private proximoId = 4;
 
-  private readonly lista = signal<Tarefa[]>([ { id: 1, titulo: 'Estudar Angular', descricao: 'Rotas e pipes', prioridade: Prioridade.ALTA, status: Status.EM_ANDAMENTO, prazo: '2026-12-15' },
-    { id: 2, titulo: 'Escrever o README', descricao: '', prioridade: Prioridade.MEDIA, status: Status.PENDENTE, prazo: '2026-12-10' },
+  private readonly lista = signal<Tarefa[]>([ { id: 1, titulo: 'Estudar Angular', descricao: '', prioridade: Prioridade.ALTA, status: Status.EM_ANDAMENTO, prazo: '2026-12-15' },
+    { id: 2, titulo: 'Escrever o README da semana 5', descricao: '', prioridade: Prioridade.MEDIA, status: Status.PENDENTE, prazo: '2026-12-15' },
     { id: 3, titulo: 'Configurar o Tailwind', descricao: 'Tema da semana 4', prioridade: Prioridade.BAIXA, status: Status.CONCLUIDA, prazo: '2026-12-08' },]);
 
 

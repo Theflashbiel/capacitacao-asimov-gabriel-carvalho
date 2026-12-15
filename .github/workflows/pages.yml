@@ -14,6 +14,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Compila o projeto Angular da semana 5
+        working-directory: semana-05-angular/gerenciador
+        run: |
+          npm ci
+          npx ng build --base-href /capacitacao-asimov-gabriel-carvalho/semana-05-angular/gerenciador/
+          cp -r dist/gerenciador/browser/. .
+          rm -rf node_modules dist .angular
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

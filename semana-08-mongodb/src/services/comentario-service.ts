@@ -1,6 +1,8 @@
 import type { Types } from "mongoose";
 import type { Comentario } from "../interfaces/comentario-interface.ts";
 import { ComentarioModel } from "../models/comentario-model.ts";
+import type { Anime } from "../interfaces/anime-interface.ts";
+import type { Usuario } from "../interfaces/usuario-interface.ts";
 
 type NovoComentario = Pick<Comentario, "usuario" | "anime" | "episodio" | "texto">;
 
@@ -9,7 +11,10 @@ export function criarComentario(dados: NovoComentario) {
 }
 
 export function listaComentarios(anime: Types.ObjectId, episodio: number) {
-    return ComentarioModel.find({ anime, episodio }).sort({ curtidas: -1 });
+  return ComentarioModel.find({ anime, episodio })
+    .sort({ curtidas: -1 })
+    .populate<{ usuario: Usuario }>('usuario')
+    .populate<{ anime: Anime }>('anime');
 }
 
 export function editarComentario(id: Types.ObjectId, texto: string) {
